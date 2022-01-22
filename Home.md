@@ -1,8 +1,8 @@
-This mod is a edit of Nerdmod's iBuild and I am in no way endorsed by Nerdmods. As required by the original terms of service I am complying with it and releasing the edits publicly, also making it clear that Nerdmods does not endorse me in any way as required by the original TOS.
+# This mod is a edit of Nerdmod's iBuild and I am in no way endorsed by Nerdmods. As required by the original terms of service I am complying with it and releasing the edits publicly, also making it clear that Nerdmods does not endorse me in any way as required by the original TOS.
 
 
 
-
+_______________________________________________________________________________
 
 Original TOS:
 
